@@ -1,0 +1,2 @@
+class ValidPasswordError(Exception):
+    pass
